@@ -1,0 +1,23 @@
+{
+  "name": "aevum-escrow-invoice",
+  "version": "1.0.0",
+  "description": "EscrowInvoice — buyer-protected invoice payments in tUSD8 on Aevum (QDay) testnet. Aevum Builder Challenge #1.",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
+    "@nomicfoundation/hardhat-ethers": "^3.1.4",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.2",
+    "chai": "^4.5.0",
+    "ethers": "^6.17.0",
+    "hardhat": "^2.30.0"
+  }
+}
